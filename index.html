@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Registro personal de hábitos diarios y rachas, con datos guardados solo en este navegador."
+    />
+    <title>Hábitos y rachas</title>
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/layout.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <div class="app-shell">
+      <header class="app-header">
+        <p class="app-header__eyebrow">Seguimiento diario</p>
+        <h1 class="app-header__title">Hábitos y rachas</h1>
+        <p class="app-header__subtitle">
+          Marca tus hábitos y observa tu progreso sin cuentas ni conexión.
+        </p>
+      </header>
+
+      <main id="main" class="app-main" tabindex="-1">
+        <p id="feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div id="app" class="app-content">
+          <section class="app-section" aria-labelledby="today-title">
+            <h2 id="today-title" class="app-section__title">Hoy</h2>
+            <p class="app-section__text">Preparando tu registro de hábitos…</p>
+          </section>
+        </div>
+      </main>
+
+      <footer class="app-footer">
+        <p>Datos guardados solo en este navegador.</p>
+      </footer>
+    </div>
+    <noscript>
+      <p class="notice">Esta aplicación necesita JavaScript para registrar tus hábitos.</p>
+    </noscript>
+    <input id="import-file" type="file" accept=".json,application/json" hidden />
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
